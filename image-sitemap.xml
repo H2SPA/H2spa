@@ -4,6 +4,9 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.h2menspa.com/</loc>
+    <image:image><image:loc>https://www.h2menspa.com/therapist-images/ren-1.webp</image:loc><image:title>Ren 任｜H2 Men's Spa 師傅照片 1</image:title></image:image>
+    <image:image><image:loc>https://www.h2menspa.com/therapist-images/ren-2.webp</image:loc><image:title>Ren 任｜H2 Men's Spa 師傅照片 2</image:title></image:image>
+    <image:image><image:loc>https://www.h2menspa.com/therapist-images/ren-3.webp</image:loc><image:title>Ren 任｜H2 Men's Spa 師傅照片 3</image:title></image:image>
     <image:image>
       <image:loc>https://www.h2menspa.com/h2-main-banner.webp</image:loc>
       <image:title>H2 Men's Spa｜Hush &amp; Horizon</image:title>
