@@ -1314,6 +1314,18 @@ footer{
   </div>
 
   <div id="therapist-list">
+    <article class="card therapist" data-tags="fit" role="button" tabindex="0"
+             aria-haspopup="dialog" aria-controls="detailPanel"
+             aria-label="查看 Ren 任的照片與詳細資料"
+             onkeydown="handleTherapistKey(event,'ren')" onclick="openTherapist('ren')">
+      <img class="therapist-cover" src="therapist-images/ren-1.webp" alt="H2 Men's Spa 師傅 Ren 任" width="360" height="480" loading="lazy" decoding="async">
+      <div class="info">
+        <h3>Ren 任｜166/54/26</h3>
+        <p>小隻馬、白淨帥氣、刺青、高反差</p>
+        <div class="tag-row"><span class="tag">精實型男</span></div>
+      </div>
+    </article>
+
 <article class="card therapist"
          data-tags="muscle skill gentle"
          role="button"
@@ -2003,6 +2015,13 @@ footer{
 </div>
   <script>
 const therapistDetails = {
+  ren:{
+    name:"Ren 任",
+    meta:"166 / 54 / 26",
+    tags:["精實型男"],
+    desc:"小隻馬、白淨帥氣、刺青、高反差",
+    images:["therapist-images/ren-1.webp","therapist-images/ren-2.webp","therapist-images/ren-3.webp"]
+  },
   link:{
     name:"Link 林克",
     meta:"176 / 76 / 20",
